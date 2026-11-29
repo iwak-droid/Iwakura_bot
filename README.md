@@ -22,6 +22,7 @@ previx default= . (bisa di ubah).
 .mp3 =URL Mengunduh audio.   
 .fc =Generator percakapan fiksi.   
 .q =Quote acak (ini bisa di custom bebas masukkan sendiri). 
+
 .game =Mini games. 
 .ping =Cek respons. 
 .status =Status bot. 
