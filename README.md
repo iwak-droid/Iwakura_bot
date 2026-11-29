@@ -5,7 +5,7 @@ IWAKURA v1.1.0 — Modular WhatsApp Multifunctional Bot berbasis Node.js dan Bai
 pkg update && pkg upgrade
 pkg install nodejs-lts ffmpeg python-yt-dlp git unzip nano
 
-git clone https://github.com/iwak-project/IWAKURA.git
+git clone https://github.com/iwak-droid/IWAKURA.git
 cd IWAKURA
 
 npm install
@@ -17,14 +17,15 @@ nano .env (di bagian ini masukkan no utama/owner   dan nama owner lalu masukkan 
 npm start = menjalankan bot nya
 
 previx default= . (bisa di ubah)
-.dl=URL Mengunduh video
-.mp3 =URL Mengunduh audio
-.fc =Generator percakapan fiksi
-.q =Quote acak (ini bisa di custom bebas masukkan sendiri)
-.game =Mini games
-.ping =Cek respons
-.status =Status bot
-.runtime =Waktu aktif
-.info =Informasi bot
-.owner =Informasi operator
-.ai =not yet made yet
+
+.dl=URL Mengunduh video.  
+.mp3 =URL Mengunduh audio.   
+.fc =Generator percakapan fiksi.   
+.q =Quote acak (ini bisa di custom bebas masukkan sendiri). 
+.game =Mini games. 
+.ping =Cek respons. 
+.status =Status bot. 
+.runtime =Waktu aktif.  
+.info =Informasi bot.     
+.owner =Informasi operator. 
+.ai =not yet made yet. 
