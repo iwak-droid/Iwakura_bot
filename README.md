@@ -1,10 +1,11 @@
 # Iwakura_BOT
 IWAKURA v1.1.0 — Modular WhatsApp Multifunctional Bot berbasis Node.js dan Baileys. Dilengkapi fitur media, sticker, downloader, quote, mini games, dan system utilities. Dirancang untuk Android Termux dan Linux.
+
 #installasi 
 pkg update && pkg upgrade
 pkg install nodejs-lts ffmpeg python-yt-dlp git unzip nano
 
-git clone https://github.com/USERNAME/IWAKURA.git
+git clone https://github.com/iwak-project/IWAKURA.git
 cd IWAKURA
 
 npm install
