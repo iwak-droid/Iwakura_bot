@@ -21,8 +21,7 @@ previx default= . (bisa di ubah).
 .dl=URL Mengunduh video.  
 .mp3 =URL Mengunduh audio.   
 .fc =Generator percakapan fiksi.   
-.q =Quote acak (ini bisa di custom bebas masukkan sendiri). 
-
+.q =Quote acak (ini bisa di custom bebas). 
 .game =Mini games. 
 .ping =Cek respons. 
 .status =Status bot. 
