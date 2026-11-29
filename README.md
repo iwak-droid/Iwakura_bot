@@ -162,6 +162,3 @@ Jangan menurunkan Baileys di bawah 7.0.0-rc12: versi lama terdampak [GHSA-qvv5-j
 
 `.ai` hanya menjawab "belum tersedia". Modul `src/lib/ai.js` tetap nonaktif dan tidak memanggil layanan apa pun.
 
-## Hak atas gambar
-
-Karakter pada banner tampaknya berasal dari karya anime berhak cipta. Pastikan Anda berhak memakainya sebelum menyebarkan proyek. `MENU_BANNER=false` menghentikan pengirimannya lewat bot. Hal yang sama berlaku untuk gambar yang Anda masukkan ke koleksi stiker.
