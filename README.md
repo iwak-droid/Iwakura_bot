@@ -1,6 +1,6 @@
 ![IWAKURA — WhatsApp Bot • Serial Experiments](assets/brand/banner.jpg)
 
-# IWAKURA v1.1.0
+# IWAKURA v0.0.1
 
 WhatsApp multifunctional bot yang modular. JavaScript (CommonJS), Node.js, Baileys, database JSON. Ditujukan untuk Android + Termux. Gratis, tanpa API key.
 
