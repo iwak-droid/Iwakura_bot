@@ -223,3 +223,6 @@ Note: Linux compatibility depends on the installed dependencies, system architec
 
 For the banner, it's from another anime, Serial Experiments, I edited it myself to make it a bit better. I got the source from the internet and the anime.
 
+
+##note 
+Bisa dipilih pairing atau qrcode 
