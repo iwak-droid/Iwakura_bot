@@ -1,0 +1,20 @@
+node_modules/
+sessions/
+session-backups/
+.env
+.env.*
+!.env.example
+database/*.json
+database/*.bak
+database/*.tmp
+database/*.corrupt-*
+*.log
+*.zip
+.DS_Store
+tmp/
+# Koleksi pribadi
+quotes/quote.txt
+assets/stickers/*
+assets/anime/*
+!assets/stickers/.gitkeep
+!assets/anime/.gitkeep

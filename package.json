@@ -1,0 +1,22 @@
+{
+  "name": "iwakura",
+  "version": "1.1.0",
+  "description": "IWAKURA - WhatsApp bot modular berbasis Baileys",
+  "main": "index.js",
+  "type": "commonjs",
+  "private": true,
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test",
+    "session": "node scripts/session.js",
+    "doctor": "node scripts/doctor.js"
+  },
+  "engines": {
+    "node": ">=20.12.0"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.0.0-rc14",
+    "qrcode-terminal": "0.12.0"
+  },
+  "license": "UNLICENSED"
+}
