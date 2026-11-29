@@ -162,6 +162,8 @@ Jangan menurunkan Baileys di bawah 7.0.0-rc12: versi lama terdampak [GHSA-qvv5-j
 
 `.ai` hanya menjawab "belum tersedia". Modul `src/lib/ai.js` tetap nonaktif dan tidak memanggil layanan apa pun.
 
+
+
  ##Platform Support
 
 IWAKURA is designed to run on:
@@ -194,21 +196,22 @@ https://github.com/yt-dlp/yt-dlp#installation
 Download IWAKURA:
 
 git clone https://github.com/iwak-droid/Iwakura_BOT.git
+
 cd Iwakura_BOT
 
 Install dependencies:
 
-npm install
+npm install     
 
 Configure the bot:
 
-cp .env.example .env
-nano .env
+cp .env.example .env     
+nano .env    
 
 Run checks:
 
-npm test
-npm run doctor
+npm test.   
+npm run doctor.    
 
 Start IWAKURA:
 
@@ -216,6 +219,7 @@ npm start
 
 Note: Linux compatibility depends on the installed dependencies, system architecture, and WhatsApp connection requirements. Not every distribution or feature has been independently tested.
 
-##masalah gambar 
-untuk banner itu dari anime serial experiments lain,itu aku edit sendiri Agar lebih bagus sedikit sumbernya aku ambil dari internet dan anime nya.
+##Image issue.
+
+For the banner, it's from another anime, Serial Experiments, I edited it myself to make it a bit better. I got the source from the internet and the anime.
 
